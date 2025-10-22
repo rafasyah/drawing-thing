@@ -6,7 +6,7 @@ canvas.height = window.innerHeight;
 
 let drawing = false;
 let backgroundImage = new Image();
-backgroundImage.src = "20250527_223243.jpg";  // Replace with your image path
+// backgroundImage.src = "20250527_223243.jpg";  // Replace with your image path
 
 backgroundImage.onload = () => {
   ctx.drawImage(backgroundImage, 0, 0, canvas.width, canvas.height);
